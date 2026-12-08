@@ -49,3 +49,6 @@ web/public/materiales/
 # Antigravity Agent Config (local, no subir a git)
 .agents/
 
+CLAUDE.md
+AGENTS.md
+.claude/
