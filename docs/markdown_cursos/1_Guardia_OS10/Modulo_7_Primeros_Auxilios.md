@@ -6,7 +6,7 @@
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     69
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Algunos ejemplos de Problemas Éticos en el trabajo de un Guardia de
 Seguridad:
@@ -58,7 +58,7 @@ INTOXICACIONES UC                     6353800
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     70
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Hay una serie de prioridades que debemos seguir cuando nos encontramos un
 accidente:
@@ -122,7 +122,7 @@ Obstrucción de las vías aéreas superiores por un cuerpo
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     71
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 sólido o líquido.
 Inhalación de gases tóxicos.
@@ -178,7 +178,7 @@ siguientes pasos
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     72
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 • Confirme que la víctima esta acostada sobre la espalda y abra la vía respiratoria
 extendiendo la cabeza hacia atrás.(abrir la vía aérea)
@@ -230,7 +230,7 @@ quemadura (25% en adultos y 10% en niñ os) y de la zona
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     73
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 afectada. Una quemadura que afecte a una zona crítica : cabeza, manos, pies y
 genitales, es grave.
@@ -291,7 +291,7 @@ la quemadura. La ropa cali ente puede seguir provocando quemaduras, por lo que e
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     74
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 importante refrescarla con agua. No debemos tenerle miedo al agua, es un gran aliado
 de las quemaduras. Si es una extremidad la meteremos en agua  y refrescaremos
@@ -353,7 +353,7 @@ Trasladar a un centro asistencial.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     75
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 ESGUINCE: Es la separación momentánea de las superficies articulares, que producen
 la distensión de los ligamentos. Pudiendo incluso  cortarse.
@@ -415,7 +415,7 @@ Deformidad (difícil de apreciar)
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     76
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Contractura muscular
 Imposibilidad de mover uno o varios miembros
@@ -478,7 +478,7 @@ lesionado que podemos cubrir con un vendaje alrededor de la cabeza y trasladarem
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     77
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 a la víctima lo más rápido posible a un hospital para que pueda ser visto por un
 oftalmólogo.

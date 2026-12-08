@@ -6,7 +6,7 @@
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     39
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 * Proximidad: Actuar lo más cerca posible, desde el punto de vista físico al lugar
 del evento para no estigmatizar a los afectados con su traslado a un centro de
@@ -62,7 +62,7 @@ Finalidad principal de una empresa
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     40
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 * Dar servicio a los clientes
 * Beneficiar a los empleados
@@ -120,7 +120,7 @@ pueda crear la especialización en la ejecución de las mismas.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     41
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Equilibrio de Dirección–Control
 Consiste en diseñar una estructura de tal forma que nos permita coordinar las acciones
@@ -178,7 +178,7 @@ La Jerarquía de las Necesidades (Según Abraham Maslow)
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     42
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 El individuo en particular y la sociedad en su conjunto tienen necesidades  básicas
 de Seguridad. Abraham Maslow psicólogo elaboró la teoría de las Jerarquías de las
@@ -237,7 +237,7 @@ cualquier otra forma de penetración que pueda vulnerar la seguridad de:
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     43
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 UNIDAD TEMÁTICA SEGUNDA
 Peligros en la actividad Empresarial

@@ -8,7 +8,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Contacto — OTEC APRECAP",
   description:
-    "Contáctanos: Santo Domingo 1160, oficina 407, Metro Plaza de Armas. WhatsApp y teléfonos de OTEC APRECAP.",
+    "Contáctanos: Santo Domingo 1160, oficina 408, Metro Plaza de Armas. WhatsApp y teléfonos de OTEC APRECAP.",
 };
 
 export default function ContactoPage() {

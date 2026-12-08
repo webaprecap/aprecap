@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
     ],
   },
   serverExternalPackages: ["jose"],
+  async redirects() {
+    return [
+      { source: "/pago/:path*", destination: "/cursos", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

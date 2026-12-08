@@ -6,7 +6,7 @@
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     59
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 - Difundir el plan de evacuación general, por los diferentes canales de comunicación.
 - Presentar informes y recomendaciones al coordinador del Programa de Riesgos
@@ -62,7 +62,7 @@ occidental.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     60
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Ondas de Radio
 En el año 1873, el físico británico James Clerk Maxwell publicó su teoría sobre las
@@ -117,7 +117,7 @@ BAJAS
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     61
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 LF FRECUENCIAS BAJAS 10.000 a
 1.000 m
@@ -193,7 +193,7 @@ watts.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     62
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Bases: equipos diseñados para este fin, que permanecen fijos en una posi ción
 determinada.
@@ -254,7 +254,7 @@ atmósfera, entre otros.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     63
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 UNIDAD TEMÁTICA SEGUNDA
 Comunicación y enlace
@@ -310,7 +310,7 @@ Variables que condicionan una buena comunicación
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     64
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 * Toda comunicación es tanto digital (letra, palabra) como análoga (voz, postura,
 gestos)
@@ -369,7 +369,7 @@ Mediante este invento el mundo de la información inició una nueva era.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     65
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Cuando una onda de rad io atraviesa un hilo conductor, induce en el un movimiento
 de carga eléctrica (voltaje) que puede ser transformado en señales de audio o de
@@ -434,7 +434,7 @@ electrónico, donde la comunicación es escrita. Si se incorpora un micrófono a
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     66
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 sistema computacional es posible la comunicación oral. Aun más, si ambos
 computadores (emisor y receptor) tienen una cá mara web, las personas pueden
@@ -492,7 +492,7 @@ una buena relación entre los demás y un fiel cumplimiento de sus deberes.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     67
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 I) Ética:
 La palabra ética es de origen griego que significa costumbres, y así hace referencia
@@ -550,7 +550,7 @@ convincentes, con el deseo de ayudar o servir a otros y de suplir sus necesidade
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     68
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Significa acatar y cumplir las ór denes e instrucciones de l os j efes o superiores,
 siendo el fundamento de la disciplina en las relaciones laborales, demostrando

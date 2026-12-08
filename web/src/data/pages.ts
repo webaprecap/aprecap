@@ -26,7 +26,7 @@ export const paginas: Pagina[] = [
     "title": "Contacto",
     "heading": "Contacto",
     "source": "",
-    "body": "## ¿Quieres que te contactemos?\n\n###### Déjanos tus datos y lo haremos tan pronto sea posible.\n\n## Datos de contacto\n\n###### Dirección\n\nSanto Domingo 1160, oficina 407. Metro Plaza de Armas, salida linea 3 Catedral con Bandera.\n\n###### Teléfono\n\n+56 9 6504 2143\n\n###### Email\n\ncontacto@institutoaprecap.cl",
+    "body": "## ¿Quieres que te contactemos?\n\n###### Déjanos tus datos y lo haremos tan pronto sea posible.\n\n## Datos de contacto\n\n###### Dirección\n\nSanto Domingo 1160, oficina 408. Metro Plaza de Armas, salida linea 3 Catedral con Bandera.\n\n###### Teléfono\n\n+56 9 6504 2143\n\n###### Email\n\ncontacto@institutoaprecap.cl",
     "images": []
   },
   {

@@ -6,7 +6,7 @@
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     44
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 El Estudio de Seguridad es un documento elaborad o por las entidades
 contempladas en el art. 3º del D.L.  Nº 3.607 (Bancarias, Financieras, Entidades
@@ -64,7 +64,7 @@ naturales o entidad es q ue contraten servicios de Guardias de Seguridad, porter
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     45
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 nocheros, rondines, u otros similares. Se confeccionara en base a formato y formulario
 sobre Información para Decisiones Policiales, documentación que se contiene en Anexo
@@ -119,7 +119,7 @@ UNIDAD TEMÁTICA TERCERA
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     46
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Funciones y características de las barreras en Seguridad de
 Instalaciones
@@ -176,7 +176,7 @@ electrónicamente
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     47
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Barreras animales: Utilización de ciertos animales conforme sus características. Ej:
 Perro
@@ -233,7 +233,7 @@ del Vigilante Privado como del Guardia de Seguridad, serán  asignadas conforme 
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     48
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 realidad propia de cada instal ación, correspondiendo a las características propias de
 cada una de ellas.
@@ -294,7 +294,7 @@ decir; dejar en claro a que, cómo concurrió o cual fue el motivo de su visita,
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     49
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 el responsable de haber autorizado su ingreso, a que lugar o área de la instalación se
 le autoriza a ingresar.
@@ -356,7 +356,7 @@ Además, los Guardias de seguridad deben cumplir durante las rondas con lo sigui
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     50
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 1. Utilizar diferentes rutas.
 2. Inspeccionar las barreras perimetrales
@@ -416,7 +416,7 @@ Se realizan generalmente al interior de áreas de oficinas o edificios.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     51
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Patrullajes: Acción que  permite desplazar la seguridad para el control general de
 zonas más extensas de la instalación. Requieren de establecimiento de puntos de
@@ -478,7 +478,7 @@ del posible artefacto.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     52
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 * Realizarlo de afuera hacia adentro y de abajo hacia arriba.
 * Si el área es m uy extensa, distribuirse en grupos, dependiendo de la cantidad
@@ -537,7 +537,7 @@ instalación para evitar mayores consecuencias en caso de un siniestro.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     53
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 * Las luces de emergencia son vitales en un siniestro. Recuerde que
 Bomberos deberá cortar la electricidad antes de aplicar agua, y esto implica
@@ -598,7 +598,7 @@ responde a una visión objetiva del tema a tratar y solamente se plantea una
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     54
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 visión sesgada y personal de un tema que afecta a todo un conjunto de
 individuos.
@@ -648,7 +648,7 @@ almacenada como identificación y cada vez que la persona requiera acceso
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     55
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 dependiendo del tipo de lectora biométrica la misma comparara la imagen que lee con
 la que esta almacenada. Este procedimiento tiene la ventaja de que esta identificación
@@ -707,7 +707,7 @@ estacionamientos, jardines, etc.) y generalmente rodeando las líneas de edifica
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     56
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 la empresa o recinto. Los dispositivos usados en este ámbito son: Circuito cerrado de
 televisión, sensor acústico, sensor infrarrojo y sensor microondas.
@@ -767,7 +767,7 @@ tarados. (Un rociador automático o sprinkler es uno de ellos).
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     57
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Detectores de llama  Reaccionan frente a las radiaciones, ultravioleta o infrarroja,
 propias del espectro.
@@ -819,7 +819,7 @@ y granangular.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     58
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 c) Videograbadoras: Equipos cuya función es almacenar la información
 registrada por  la cámara.  Este registro puede efectuarse utilizando m edios

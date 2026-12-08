@@ -7,7 +7,7 @@
 Manual Curso de Guardias de Seguridad Privada, OS -10
 87
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 Convención Interamericana para Prevenir,
 Sancionar y Erradicar la Violencia Contra la
@@ -58,7 +58,7 @@ legítimos.
 Manual Curso de Guardias de Seguridad Privada, OS -10
 88
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
  Calidad: Los datos deben ser exactos y actualizados.
  Transparencia e Información: Informar al titular de forma clara sobre el uso de
@@ -103,7 +103,7 @@ tipo, representando un atributo.
 Manual Curso de Guardias de Seguridad Privada, OS -10
 89
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
  Registro (Fila): Conjunto de campos relac ionados que representan un elemento
 único.
@@ -157,7 +157,7 @@ Tratamiento de datos personales
 Manual Curso de Guardias de Seguridad Privada, OS -10
 90
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 El tratamiento de datos personales abarca cualquier operación técnica, automatizada o
 no (recolección, almacenamiento, uso, cesión, eliminación), realizada sobre

@@ -5,12 +5,12 @@ export const SITE_TAGLINE =
   "Capacitación · Asesorías · Seguridad Privada";
 
 export const CONTACTO: DatosContacto = {
-  direccion: "Santo Domingo 1160, oficina 407",
+  direccion: "Santo Domingo 1160, oficina 408",
   metro: "Metro Plaza de Armas, salida línea 3, Catedral con Bandera",
   telefono: "+56 9 6504 2143",
   telefono2: "+56 9 5402 4935",
-  telefonoFijo: "224367 0572",
-  telefonos: ["+56 9 6504 2143", "+56 9 5402 4935", "224367 0572"],
+  telefonoFijo: "+56 2 3377 7987",
+  telefonos: ["+56 9 6504 2143", "+56 9 5402 4935", "+56 2 3377 7987"],
   whatsapp: "+56 9 6504 2143",
   whatsappLink: "https://wa.me/56965042143",
   whatsapp2: "+56 9 5402 4935",

@@ -6,7 +6,7 @@
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     1
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 MANUAL
 CURSO DE FORMACIÓN
@@ -22,7 +22,7 @@ GUARDIAS DE SEGURIDAD
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     2
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 1. AREA LEGAL
 LEGISLACIÓN DE SEGURIDAD PRIVADA
@@ -76,7 +76,7 @@ constituidos son:
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     3
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 • La Voluntad: Tanto la acción u omisión voluntario debe ser penada por la Ley.
 DELITO FLAGRANTE. (Art. Nº 130 del CHP.)
@@ -134,7 +134,7 @@ Garantía, sobre un delito
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     4
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 j) DECLARACIONES EN CAUSAS CRIMINALES
 No se podrá obligar al inculpado a que declare bajo juramento sobre hecho propio,
@@ -189,7 +189,7 @@ flagrante o no flagrante, dejando constancia en el libro de novedades del servic
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     5
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 e) PERSONAS OBLIGADAS Y FACULTADAS PARA DETENER.
  Por orden de un funcionario público, expresamente facultado por ley, a menos
@@ -249,7 +249,7 @@ Según el Art. 10º del C.P. están exentos de responsabilidad criminal
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     6
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Intervalo lucido.
 2) Mayor de 1 4  y menor de 18 años ( se regula por lo dispuesto en la de
@@ -310,7 +310,7 @@ astucia, fraude o disfraz.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     7
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 6) Abusar el delincuente de la superioridad de su sexo o de sus fuerzas, en
 términos que el ofendido no pudiera defenderse con posibilidades de repeler la
@@ -366,7 +366,7 @@ dirigido en su contra
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     8
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 II. JUEZ DE GARANTÍA:  Es el encargado de asegurar que no se vulneren los
 derechos de los intervinientes en el procedimiento, incluida en las victi mas, testigos e
@@ -418,7 +418,7 @@ comunica al imputado que se encuentra re alizando una investigación en su contr
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     9
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 uno o más hechos que constituyen delitos. La duración no puede ser mayor al plazo de
 2 años.
@@ -469,7 +469,7 @@ derivadas del hecho punible.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     10
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 b) Acción Penal Privada: Es aquella acción que sólo puede ser ejercida por la victima
 del delito.
@@ -520,7 +520,7 @@ reestablecer el derecho y asegurar  la debida protección de afectado .El Juez p
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     11
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 ordenar que el indivi duo sea traído a su presencia y su decreto será obedeci do p or
 todos. Instruido los antecedentes, decretara su libertad inmediata o hará que se
@@ -573,7 +573,7 @@ necesario que hayan cumplido con el Servicio M ilitar o haber sido miembro de la
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     12
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 FF.AA ., de Carabineros de Chile, del Servicio de Investigaciones y/o Gendarmería, y
 se le exige un mínimo de 18 años
@@ -627,7 +627,7 @@ c) CONTROL DE LOS GUARDIAS DE SEGURIDAD.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     13
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Mediante Ley Nº 19.303, le fue asignada a Carabineros de Chile el control de la
 seguridad privada y dirigir permanentemente las tares de vig ilancia privada que
@@ -685,7 +685,7 @@ técnicas y propias para la capacitación.Cumplir instrucciones sobre su capacit
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     14
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 5. REGLAMENTO DEL DTO. LEY 3.607. DECRETO SUPREMO Nº 1.773
 Contenido. Establece normas sobre el funcionamiento de los VVPP., el contenido para
@@ -744,7 +744,7 @@ iguales o superiores al equivalente de 500 UF.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     15
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 11. REGLAMENTO DE LA LEY 19.303.D/S 1.772
 Venta de combustible en Estaciones de  Servicios, gas licuado que deben implementar.
@@ -802,7 +802,7 @@ física y psíquica y no haber sido sancionado por un crimen o simple delito o s
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     16
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 violencia intrafamiliar. Están prohibidas en locales Públ icos del país, el porte y uso de
 ARAMAS BLANCAS.
@@ -854,7 +854,7 @@ b) CONTRATO DE TRABAJO. (Art. 7 al 12 del C.T.)
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     17
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Contrato individual de trabajo, es una convención por la cual el empleador y el
 trabajador se obligan recíprocamente,  éste a prestar servicios personales, bajo
@@ -914,7 +914,7 @@ de naves pesqueras.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     18
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Art. 23º: Sin perjuicio de lo señalado en el artículo anterior, los trabajadores que se
 desempeñen a bordo de naves pesqueras tendrán derecho a uno o vario s descansos,
@@ -972,7 +972,7 @@ Gratificación
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     19
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Art. 43º: Los reajustes legales no se aplicarán a las remuneraciones y beneficios
 estipulados en contratos y convenio colectivo de trabajo.
@@ -1025,7 +1025,7 @@ Muerte del trabajador.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     20
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Vencimiento del plazo convenido del plazo convenido en el contrato, la duración del
 contrato a plazo fijo no podrá exceder de un año.

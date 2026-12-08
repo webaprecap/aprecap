@@ -7,7 +7,7 @@
 Manual Curso de Guardias de Seguridad Privada, OS -10
 91
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 La Ley 21.719 en Chile busca un entorno más segur o, fortaleciendo la protección
 de datos personales con altas sanciones financieras.
@@ -49,7 +49,7 @@ instalación
 Manual Curso de Guardias de Seguridad Privada, OS -10
 92
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 La motivación, fidelidad y compromiso del personal de segur idad privada son pilares
 fundamentales para proteger instalaciones, personas y activos. Se logran mediante
@@ -102,7 +102,7 @@ general, cualquier parte interesada
 Manual Curso de Guardias de Seguridad Privada, OS -10
 93
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 No discriminación y perspectiva de género.
 La discriminación es un trato desigual, injusto o desfavorable basado en pre juicios,
@@ -158,7 +158,7 @@ transversalizar la perspectiva de género y prevenir la violencia, incluyendo el
 Manual Curso de Guardias de Seguridad Privada, OS -10
 94
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 trabajo sectorial para reducir la brecha salarial, que se sitúa en torno al 10 -12% en
 diversos niveles.
@@ -213,7 +213,7 @@ ejercicio de sus funciones. Asumiendo un compromiso solemne de cumplir sus
 Manual Curso de Guardias de Seguridad Privada, OS -10
 95
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 obligaciones profesionales, de tal forma, que su quehacer sea una garantía de
 seguridad y protección para la empresa que trabaja.
@@ -268,7 +268,7 @@ constantemente honradez, ya que es el protector de las personas, bienes e
 Manual Curso de Guardias de Seguridad Privada, OS -10
 96
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 instalaciones de la empresa. Además debe ser honrado con el cumplimiento de sus
 tareas y compromisos que su trabajo constantemente le exige.

@@ -7,7 +7,7 @@
 Manual Curso de Guardias de Seguridad Privada, OS -10
 84
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 i) SEGURO OBLIGATORIO CONTRA RIESGOS DE ACCIDENTES DEL TRABAJO
 Y ENFERMEDADES PROFESIONALES.
@@ -59,7 +59,7 @@ pueden s er legítimamente arrebatados,
 Manual Curso de Guardias de Seguridad Privada, OS -10
 85
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 vendidos, cedidos ni renunciados por su titular bajo ningún concepto. renunciados
 por su titular bajo ningún concepto. Estos derechos, como la vida o la libertad,
@@ -112,7 +112,7 @@ Estado, como la vida, igualdad, libertad de expresión y propiedad.
 Manual Curso de Guardias de Seguridad Privada, OS -10
 86
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
  Segunda Generación (Económicos, Sociales y Culturales - DESC): Derechos que
 requieren prestaciones positivas del Estado (salud, seguridad social). educación,
@@ -167,7 +167,7 @@ teóricas, sino realidades exigibles judicialmente.
 Manual Curso de Guardias de Seguridad Privada, OS -10
 87
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 Convención Interamericana para Prevenir,
 Sancionar y Erradicar la Violencia Contra la

@@ -6,7 +6,7 @@
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     21
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 j) REGLAMENTO INTERNO. Art.153 al 157. Con diez o más trabajadores la Empresa
 está obligada a confeccionar un Reglamento de orden e higiene con obligaciones y
@@ -61,7 +61,7 @@ b) DECRETO SUPREMO 40
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     22
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 PREVENCIÓN DE RIESGOS PROFESIONALES: empresas con más de 100 trabajadores
 deben tener un departamento de Prevención de Riesgos con funciones de planificar,
@@ -114,7 +114,7 @@ ACCIONES COMUNES: Se manifiesta sin pensarlo pudiendo causar accidentes.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     23
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 G. E. M. A.
 ▪ GENTE= El personal y la Administración, deben tener en cuenta lo que se recibe
@@ -172,7 +172,7 @@ la propiedad o la interrupción del trabajo.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     24
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 El desperfecto de cualqui era de estas partes produce inesperadamente peligro para la
 gente y la propiedad. Las Empresas tienen programas de mantenimiento, pero son
@@ -228,7 +228,7 @@ Investigación de  accidentes.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     25
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 a) INTRODUCCIÓN:
 Si un accidente,  aunque sea breve, se repite, no se asegura que el resultado de la
@@ -283,7 +283,7 @@ Todas las reacciones que se producen son exotérmicas (desprenden calor),
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     26
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 produciéndose durante estas reacciones una autoalimentación. Por el contrario sin
 conseguimos suprimir algunos de estos elementos se producirá la extinción
@@ -341,7 +341,7 @@ los tres tipos de incendio anteriores.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     27
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Para controlar esta  clase de fuegos se necesitan agentes extintores, equipos y
 técnicas especiales.
@@ -401,7 +401,7 @@ tipos de extintores que se usan según la clase de incendio tipos A-B-C.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     28
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 • Agua Presurizada, Espuma, Polvo químico seco ABC
 • Espuma, Dióxido de carbono (CO2),
@@ -435,7 +435,7 @@ Dirija el chorro a la base del fuego en forma de abanico
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     29
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Una vez apagado el fuego, retroceda sin darle la espalda al fuego extinguido
 Deje el extintor usado en un lugar apartado e identificado para su recarga.
@@ -491,7 +491,7 @@ intensidad del fuego.
 
 Manual Curso de Guardias de Seguridad Privada, OS-10
 Centro de aprendizaje y Capacitación, Aprecap Spa.                     30
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.instituto-aprecap.cl
 Hachas: Se usan para desclavar las planchas de zinc y se hace ubicando la cabeza del
 clavo, tornillo, perno afianzador y golpeando de plano en sentido horizontal a la

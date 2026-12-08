@@ -7,7 +7,7 @@
 Manual Curso de Guardias de Seguridad Privada, OS -10
 131
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 Cada evento debe ser informado mediante el documento de Informaciones
 Policiales.
@@ -61,7 +61,7 @@ al plan de seguridad
 Manual Curso de Guardias de Seguridad Privada, OS -10
 132
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 El diagnóstico de situación tiene el objetivo de lograr un acercamiento lo más objetivo
 posible a la dinámica territorial, en la cual se determinan las vulnerabilidades
@@ -116,7 +116,7 @@ peligros al personal o sus bienes y garantizar el normal desarrollo de las activ
 Manual Curso de Guardias de Seguridad Privada, OS -10
 133
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 CONCEPTO DE LA PROTECCION DE INSTALACIONES
 Es el conjunto de medidas que tienen por propósito: prevenir, impedir y controlar
@@ -174,7 +174,7 @@ a) Barreras de detección de intrusos, conectadas a alarmas o sistemas de cierre
 Manual Curso de Guardias de Seguridad Privada, OS -10
 134
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 b) Sistemas de observaci ón, vigilancia y control de accesos por computadora,
 mecánica o manual
@@ -229,7 +229,7 @@ Corresponde al Guardia de Seguridad:
 Manual Curso de Guardias de Seguridad Privada, OS -10
 135
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 * Todo guardia, deberá observar toda el área circundante, para detectar cualquier
 acción sospechosa que hagan presumir eventuales atentados o asaltos.
@@ -287,7 +287,7 @@ decir; dejar en claro a que, cómo co ncurrió o cual fue el motivo de su visita
 Manual Curso de Guardias de Seguridad Privada, OS -10
 136
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 el responsable de haber autorizado su ingreso, a que lugar o área de la instalación se
 le autoriza a ingresar.
@@ -347,7 +347,7 @@ deterioro de instalaciones eléctricas, inundaciones, principio de incendios,
 Manual Curso de Guardias de Seguridad Privada, OS -10
 137
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 forados en dependencias o muros ci rcundantes, presencia de bultos o paquetes
 o elementos extraños, violación de puertas, etc.
@@ -405,7 +405,7 @@ normalidad en las instalaciones.
 Manual Curso de Guardias de Seguridad Privada, OS -10
 138
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 Ronda: Control móvil, con detenimiento y en detalla, generalmente con recorridos
 cortos y misiones específicas.
@@ -464,7 +464,7 @@ siempre que "AL TOCAR PUEDE EXPLOTAR"
 Manual Curso de Guardias de Seguridad Privada, OS -10
 139
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 Inmediatamente después de conocer acerca de la existencia de un paquete que se
 sospecha es un artefacto explosivo, debe adoptar las siguientes medidas:
@@ -523,7 +523,7 @@ para que el tribunal competente instruya el proceso correspondiente.
 Manual Curso de Guardias de Seguridad Privada, OS -10
 140
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 Entendiendo las definiciones anteriores, es preciso determinar y analizar en cada
 caso en particular las probabilidades de que pueda ocurrir un robo en la instalación y
@@ -580,7 +580,7 @@ robo, siniestro, etc.) El cual debe ser informado.
 Manual Curso de Guardias de Seguridad Privada, OS -10
 141
 Centro de aprendizaje y Capacitación, Aprecap Spa.
-Santo Domingo 1160 Of. 407. Teléfonos: +562 4367 0572 +56954024935 +56965042143
+Santo Domingo 1160 Of. 408. Teléfonos: +56 2 3377 7987 +56954024935 +56965042143
 contact@institutoaprecap.cl – www.aprecap.cl
 b) La legislación de respaldo: Como Guardia de seguridad es fundamental que
 tenga conocimiento de las normas legales que respaldan su actuación y que dan
